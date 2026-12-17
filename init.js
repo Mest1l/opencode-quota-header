@@ -194,7 +194,13 @@ module.exports = plugin.defineWindow((ctx) => {
   }
 
   function openUsage() {
-    if (Commands.Run(USAGE_COMMAND)) return
+    try {
+      // Third-party plugins cannot run the bundled usage plugin's command; keep the
+      // built-in dialog when the host allows it, otherwise fall back to the Console.
+      if (Commands.Run(USAGE_COMMAND)) return
+    } catch {
+      // Commands.Run throws when the host denies a command owned by another plugin.
+    }
     System.OpenExternal(CONSOLE_URL)
   }
 

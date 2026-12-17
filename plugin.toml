@@ -1,6 +1,6 @@
 id = "quota-header"
 name = "Quota header"
-version = "2.0.0"
+version = "2.0.1"
 contract = "1.0"
 description = "Show OpenCode Go 5-hour, weekly and monthly usage in the desktop session header"
 entry = "init.js"

@@ -1,6 +1,6 @@
 {
   "name": "quota-header",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Show OpenCode Go 5-hour, weekly and monthly usage in the desktop session header.",
   "exports": {
     "./gui-experimental": "./plugin.toml"
